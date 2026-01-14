@@ -1,4 +1,4 @@
-# Welcome to the Troop!
+# Welcome to Troop 176!
 
 Hey Scout!
 
@@ -33,6 +33,7 @@ Here’s how it works:
 * You’ll be part of a **patrol** (a small team of about 6–8 Scouts)
 * Your patrol becomes your main group for games, meetings, and campouts
 * Each patrol has a **Patrol Leader**, who is a Scout—just like you!
+* You get to pick your Patrols name - Some of the current patrols are called, Timberwolves Patrol, Cheese Patrol, Insert Name here Patrol. You can use whatever name speaks to your patrol. You will develop a patrol flag, and patrol cheer together.
 
 Your patrol:
 
@@ -103,7 +104,7 @@ Don’t worry if you’ve never camped before—we’ll teach you everything ste
 
 Scouting has ranks you can earn by learning skills and showing Scout spirit:
 
-Scout → Tenderfoot → Second Class → First Class → (and more later!)
+Scout → Tenderfoot → Second Class → First Class → Star → Life → Eagle
 
 You move at **your own pace**. No rushing. No pressure.
 
@@ -124,6 +125,27 @@ That means being:
 * Respectful
 
 Nobody’s perfect—but we always try.
+
+### The Scout Oath
+"On my honor I will do my best
+To do my duty to God and my country and to obey the Scout Law;
+To help other people at all times;
+To keep myself physically strong, mentally awake, and morally straight". 
+
+### The Scout Law
+"A Scout is:
+Trustworthy,
+Loyal,
+Helpful,
+Friendly,
+Courteous,
+Kind,
+Obedient,
+Cheerful,
+Thrifty,
+Brave,
+Clean,
+And Reverent".
 
 ---
 
