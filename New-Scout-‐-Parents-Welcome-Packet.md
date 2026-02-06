@@ -9,7 +9,7 @@ Welcome to **Troop 176**! We’re glad your Scout and your family are joining ou
 
 Troop meetings are designed to keep Scouts engaged, learning, and moving. Ending with a game helps build teamwork, friendships, and enthusiasm—while making sure Scouts leave smiling.
 
---- 
+ 
 
 ## The Big Shift: From Parent-Led to Scout-Led
 
@@ -24,6 +24,7 @@ That means:
 This can feel uncomfortable at first—but it’s where confidence and leadership are built.
 
 
+
 ## The Patrol Method (This Is Huge)
 
 Scouts are organized into patrols (small teams of 6–8 youth).
@@ -32,7 +33,8 @@ Scouts are organized into patrols (small teams of 6–8 youth).
 * Patrols camp, cook, and work together
 * Friendships and responsibility grow fast here
 
-If Cub Scouts was “family camping,” Scouting America is team camping.
+Adults serve as **coaches and mentors**, providing guidance, safety, and support while allowing Scouts to grow through experience. This approach builds confidence, responsibility, and independence.
+
 
 
 ## Advancement Is Now the Scout’s Responsibility
@@ -50,17 +52,16 @@ In Scouting America:
 
 Ranks now go:
 Scout → Tenderfoot → Second Class → First Class → Star → Life → Eagle
-
 Parents support—but do not manage advancement.
-
 We encourage Scouts to take ownership of their progress while knowing help is always available.
 
----
+
 
 ## Camping & Outdoor Activities
 
 Troop 176 camps **every month**.
 Camping is a core part of the Scouting experience.
+If Cub Scouts was “family camping,” Scouting America is team camping.
 Regular camping helps Scouts build confidence, learn outdoor skills, and grow closer to their patrol.
 
 * Campouts are age-appropriate and well-supervised
@@ -70,9 +71,7 @@ Regular camping helps Scouts build confidence, learn outdoor skills, and grow cl
 
 No prior camping experience is required—new Scouts are taught by fellow scouts and adults everything step by step.
 
-
 This builds resilience fast. Cold nights and burnt pancakes become stories, not failures.
-
 
 
 
@@ -93,6 +92,8 @@ What to avoid:
 * Talking to leaders instead of your Scout
 * Comparing progress to other Scouts
 
+
+
 ## Merit Badges ≠ School
 
 Merit badges are:
@@ -109,6 +110,8 @@ Scouts must:
 
 This is intentional—it teaches real-world skills.
 
+
+
 ## Emotional Reality Check
 
 The first 3–6 months can feel rocky:
@@ -119,6 +122,8 @@ The first 3–6 months can feel rocky:
 
 This is normal.
 Then suddenly—you’ll see confidence, independence, and pride click into place.
+
+
 
 ## The Payoff
 
@@ -136,7 +141,6 @@ Scouting America is about becoming capable, not just earning patches.
 
 ## The Scout Handbook: The Scout’s Roadmap
 
-
 Every Scout receives a Scouting America Handbook, and it becomes one of their most important tools. This is not just a book—it’s the Scout’s personal record of learning, progress, and achievement.
 
 Inside the handbook:
@@ -153,7 +157,6 @@ How Advancement Works in the Handbook
 * The handbook becomes proof of advancement and ownership
 
 Parents should encourage Scouts to protect and use their handbook, but avoid tracking or managing it for them. Learning responsibility is part of the program.
-
 
 
 
@@ -197,59 +200,30 @@ Just as important, parents build friendships with other adults, forming a suppor
 
 
 
+## Uniforms
 
+Wearing the uniform is an important part of being a Scout. It helps build pride, teamwork, and equality.
 
-# A Note for Parents & Guardians
+**Troop 176 uniform expectations:**
+
+* Scouts should wear the **official Scout uniform (Class A)** to meetings whenever possible
+* The uniform includes:
+
+  * Scout shirt with proper patches
+  * Scout pants, shorts, or belt (as available)
+  * Closed-toe shoes
+
+We understand uniforms can take time to get—new Scouts are welcome right away, even if their uniform is not complete yet.
+
+For campouts and active events, Scouts may wear a **Class B** (troop T-shirt or Scouting shirt) as directed.
+
+---
+
+---
 
 
 ---
 
-## The Patrol Method (For Parents)
-
-Troop 176 follows the **Patrol Method**, which means Scouts learn leadership by actually practicing it.
-
-* Scouts are organized into small groups called **patrols**
-* Patrols are led by Scouts, not adults
-* Scouts plan, decide, and learn together
-
-Adults serve as **coaches and mentors**, providing guidance, safety, and support while allowing Scouts to grow through experience. This approach builds confidence, responsibility, and independence.
-
----
-
-## Advancement & Progress
-
-Scouts advance at their **own pace**. There is no race.
-
-* Skills are taught by older Scouts and adult leaders
-* Requirements are completed through regular meetings, campouts, and activities
-* Growth and effort matter more than speed
-
-We encourage Scouts to take ownership of their progress while knowing help is always available.
-
----
-
-## Camping & Outdoor Activities
-
-Troop 176 camps **every month**.
-
-Regular camping helps Scouts build confidence, learn outdoor skills, and grow closer to their patrol.
-
-* Campouts are age-appropriate and well-supervised
-* Scouts camp, cook, and work within their patrols
-* Skills learned at meetings are practiced outdoors
-* Safety and youth protection guidelines are always followed
-
-No prior camping experience is required—new Scouts are taught everything step by step.
-
-Camping is a core part of the Scouting experience.
-
-* Campouts are age-appropriate and well-supervised
-* Scouts camp, cook, and work within their patrols
-* Safety and youth protection guidelines are always followed
-
-No prior camping experience is required—new Scouts are taught everything step by step.
-
----
 
 ## Uniforms
 
