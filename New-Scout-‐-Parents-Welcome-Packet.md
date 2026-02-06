@@ -217,32 +217,7 @@ We understand uniforms can take time to get—new Scouts are welcome right away,
 
 For campouts and active events, Scouts may wear a **Class B** (troop T-shirt or Scouting shirt) as directed.
 
----
 
----
-
-
----
-
-
-## Uniforms
-
-Wearing the uniform is an important part of being a Scout. It helps build pride, teamwork, and equality.
-
-**Troop 176 uniform expectations:**
-
-* Scouts should wear the **official Scout uniform (Class A)** to meetings whenever possible
-* The uniform includes:
-
-  * Scout shirt with proper patches
-  * Scout pants, shorts, or belt (as available)
-  * Closed-toe shoes
-
-We understand uniforms can take time to get—new Scouts are welcome right away, even if their uniform is not complete yet.
-
-For campouts and active events, Scouts may wear a **Class B** (troop T-shirt or Scouting shirt) as directed.
-
----
 
 ## Adult Leadership & Safety
 
@@ -254,7 +229,7 @@ Troop 176 is led by trained adult volunteers who are committed to:
 
 All activities follow Scouting safety policies and youth protection standards.
 
----
+
 
 ## How Parents Can Help
 
@@ -266,12 +241,11 @@ You support your Scout best by:
 
 There are also opportunities to volunteer when you’re ready—we’re happy to talk when the time is right.
 
----
+
 
 ## We’re Glad You’re Here
 
 Troop 176 is more than meetings and campouts—it’s a place where Scouts grow into capable, confident young leaders.
-
 Thank you for trusting us with your Scout. We look forward to a great journey together.
 
 — Troop 176 Adult Leaders
