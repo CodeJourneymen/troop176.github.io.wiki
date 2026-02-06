@@ -225,18 +225,33 @@ Just as important, parents build friendships with other adults, forming a suppor
 
 Wearing the uniform is an important part of being a Scout. It helps build pride, teamwork, and equality.
 
-**Troop 176 uniform expectations:**
+**Troop 176 scout uniform**
 
-* Scouts should wear the **official Scout uniform (Class A)** to meetings whenever possible
+* Scouts should wear the **official Scout uniform (Class A)** while traveling for activities, and at Courts of Honor.
 * The uniform includes:
 
-  * Scout shirt with proper patches
+  * Tan Scout shirt with Cherokee Area Council Strip (purchased at Scout Store), World Crest (purchased at Scout Store), Troop number strip (provided by Troop), green should loops (provided by Troop), rank patch (provided by Troop), patrol patch (if desired by Patrol)
   * Scout pants, shorts, or belt (as available)
   * Closed-toe shoes
 
 We understand uniforms can take time to get—new Scouts are welcome right away, even if their uniform is not complete yet.
 
-For campouts and active events, Scouts may wear a **Class B** (troop T-shirt or Scouting shirt) as directed.
+
+The troop provides most group camping and adventure gear like tents, stoves, tables, canoes, paddles, life vests, etc. but you will want to invest in some durable personal outdoor gear for your scout including at a minimum:
+
+* Quality rain shell and pants
+* Quality mummy sleeping bag and sleeping pad (recommend one with closed cell foam or self-inflating foam for warmth in winter)
+* Quality backpacking pack, properly sized with snug fitting hip belt
+* Quality hiking boots/shoes
+* Quality insulated jacket for cold weather
+* Long underwear for cold weather
+* Mess kit with utensils
+* Foot locker for summer camp
+
+**See event packing lists for additional event-specific personal gear.**
+
+Much of this can be procured affordably at the Gear Closet or Four Bridges Outfitters. Again, cost should not be a barrier so if you can’t afford any of this, just let an adult know and we will provide gear for you. 
+
 
 
 
