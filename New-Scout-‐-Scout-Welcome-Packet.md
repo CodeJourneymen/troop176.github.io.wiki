@@ -117,13 +117,16 @@ Scouting has ranks you can earn by learning skills, earning merit badges, demons
 
 Scout → Tenderfoot → Second Class → First Class → Star → Life → Eagle
 
-One of the first things you need to do is get a Scout Handbook (and make or buy a cover for it). You should bring it to all meetings and campouts. 
-This is your guide to advancement and has everything you need to get to First Class. 
-After that, you’ll be focused on merit badges, service hours, and leadership positions to climb from Star to Life to Eagle. 
+* One of the first things you need to do is get a Scout Handbook (and make or buy a cover for it). You should bring it to all meetings and campouts. 
+* This is your guide to advancement and has everything you need to get to First Class. 
+* After that, you’ll be focused on merit badges, service hours, and leadership positions to climb from Star to Life to Eagle. 
 
-You move at **your own pace**. You’ll be encouraged and supported by other scouts and leaders but the journey to Eagle is your responsibility.
+* You move at **your own pace**. You’ll be encouraged and supported by other scouts and leaders 
+* But the journey to Eagle is your responsibility.
 
-With focus, self-motivation, and attending summer camp, Scouts can get to first class within a year or two if they want. Many take longer but some get there even faster. First class or higher rank scouts can sign off on your requirements, but it’s up to you to ask them to. 
+* With focus, self-motivation, and attending summer camp, Scouts can get to first class within a year or two if they want. 
+* Many take longer but some get there even faster. 
+* First class or higher rank scouts can sign off on your requirements, but it’s up to you to ask them to. 
 
 
 
@@ -141,7 +144,10 @@ With focus, self-motivation, and attending summer camp, Scouts can get to first 
 
 ## Courts of Honor
 
-We award merit badges, rank advancement, and other awards at a Court of Honor. These happen every few months and are on the Troop Calendar. Parents, siblings, relatives, and friends are all welcome and encouraged to attend Courts of Honor. Usually they are held in the Scout Cabin but sometimes they are at a special location. You should pay special attention to wearing your full Class-A uniform along with your Merit Badge Sash to the Court of Honor.
+* We award merit badges, rank advancement, and other awards at a Court of Honor. 
+* These happen every few months and are on the Troop Calendar. Parents, siblings, relatives, and friends are all welcome and encouraged to attend Courts of Honor. 
+* Usually they are held in the Scout Cabin but sometimes they are at a special location. 
+* You should pay special attention to wearing your full Class-A uniform along with your Merit Badge Sash to the Court of Honor.
 
 
 
