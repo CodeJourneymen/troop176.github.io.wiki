@@ -10,5 +10,7 @@ We are on signal Mountain.
 * **Tradition:** We *always* finish meetings with a game
 
 Troop meetings are designed to keep Scouts engaged, learning, and moving. Ending with a game helps build teamwork, friendships, and enthusiasm—while making sure Scouts leave smiling.
+
 [Scout Welcome Packet](https://github.com/CodeJourneymen/troop176.github.io/wiki/New-Scout-%E2%80%90-Scout-Welcome-Packet)
+
 [Parent Welcome Packet] (https://github.com/CodeJourneymen/troop176.github.io/wiki/New-Scout-%E2%80%90-Parents-Welcome-Packet)
