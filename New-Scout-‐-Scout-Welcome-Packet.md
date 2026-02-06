@@ -129,8 +129,13 @@ With focus, self-motivation, and attending summer camp, Scouts can get to first 
 
 ## Merit Badges
 
-Merit badges are available for a wide range of exciting and interesting topics. They can be earned at summer camp, at merit badge colleges, or independently by asking your Patrol Leader or the Senior Patrol Leader to identify a counselor for the merit badge you want to earn. Often Troop activities will align with merit badge requirements but it is up to you to engage the counselor to sign off on your progress.
-21 merit badges are required for the Eagle Rank, 14 of those are a list of required badges that you will accumulate over the course of your journey to Eagle. The others are up to you! What have you always wanted to try? What career do you think you might like? What have you been curious about or even potentially afraid of? Merit badges are a great way to explore the world and find hobbies, interests, and even careers that you never even knew about before Scouting. 
+* Merit badges are available for a wide range of exciting and interesting topics.
+* They can be earned at summer camp, at merit badge colleges, or independently by asking your Patrol Leader or the Senior Patrol Leader to identify a counselor for the merit badge you want to earn. 
+* Often Troop activities will align with merit badge requirements but it is up to you to engage the counselor to sign off on your progress.
+
+* 21 merit badges are required for the Eagle Rank, 14 of those are a list of required badges that you will accumulate over the course of your journey to Eagle. 
+* The others are up to you! What have you always wanted to try? What career do you think you might like? What have you been curious about or even potentially afraid of? 
+* Merit badges are a great way to explore the world and find hobbies, interests, and even careers that you never even knew about before Scouting. 
 
 
 
