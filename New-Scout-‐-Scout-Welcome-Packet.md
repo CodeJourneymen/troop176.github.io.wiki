@@ -1,5 +1,5 @@
 # Welcome to Troop 176!
-
+![crossover](https://github.com/CodeJourneymen/troop176.github.io/blob/main/wiki_images/scout_paper.webp)
 Hey Scout!
 
 We’re really excited that you’re joining our Scout troop. You’re about to start an adventure filled with camping, friends, skills, leadership, and tons of fun. This troop is **your** troop—and you’re an important part of it from day one.
