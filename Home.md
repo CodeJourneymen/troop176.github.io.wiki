@@ -1,6 +1,4 @@
-# Welcome to the Troop 176 wiki!
-
-We are on signal Mountain.
+# Welcome to the Troop 176 wiki.
 
 ## About Troop 176
 
