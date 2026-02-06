@@ -81,13 +81,16 @@ But the decisions? The planning? The action?
 
 ## Meetings: What to Expect
 
+Troop meetings are generally every Monday at 7:00pm at the Scout Cabin at St. Augustine. The PLC meeting will replace the Troop meeting after monthly activities but check the calendar if in doubt. 
 At troop meetings, you’ll usually:
 
+* Wear your Class-A uniform (tan uniform shirt, scout belt, scout pants, scout socks, other things like hats or neckerchiefs are optional)
 * Meet with your patrol
+* Open with the pledge, oath, law, and outdoor code
 * Learn new Scout skills
-* Play games
 * Plan campouts and activities
 * Work on rank requirements
+* Play Games
 
 Meetings are active, fun, and sometimes loud—and that’s okay!
 
@@ -100,24 +103,38 @@ Camping is one of the best parts of Scouting.
 On campouts, you’ll:
 
 * Sleep in tents
-* Cook your own food with your patrol
-* Learn outdoor skills
-* Go hiking, fishing, or exploring
+* Eat great food that you’ll learn to cook with your patrol
+* Learn outdoor skills like wilderness survival, navigating with a map and compass, identifying plants, animals, and rocks, and much more!
+* Go hiking, backpacking, boating, fishing, or exploring
 * Sit around campfires and tell stories
 
-Don’t worry if you’ve never camped before—we’ll teach you everything step by step.
+Don’t worry if you’ve never camped before—your fellow scouts will teach you everything step by step.
 
 ---
 
-## Advancement: Moving Up the Ranks
+## Advancement: The Journey to Eagle
 
-Scouting has ranks you can earn by learning skills and showing Scout spirit:
+Scouting has ranks you can earn by learning skills, earning merit badges, demonstrating leadership, volunteering and showing Scout spirit:
 
 Scout → Tenderfoot → Second Class → First Class → Star → Life → Eagle
 
-You move at **your own pace**. No rushing. No pressure.
+One of the first things you need to do is get a Scout Handbook (and make or buy a cover for it). You should bring it to all meetings and campouts. 
+This is your guide to advancement and has everything you need to get to First Class. 
+After that, you’ll be focused on merit badges, service hours, and leadership positions to climb from Star to Life to Eagle. 
 
-Your patrol mates and older Scouts will help you along the way.
+You move at **your own pace**. You’ll be encouraged and supported by other scouts and leaders but the journey to Eagle is your responsibility.
+
+With focus, self-motivation, and attending summer camp, Scouts can get to first class within a year or two if they want. Many take longer but some get there even faster. First class or higher rank scouts can sign off on your requirements, but it’s up to you to ask them to. 
+
+## Merit Badges
+
+Merit badges are available for a wide range of exciting and interesting topics. They can be earned at summer camp, at merit badge colleges, or independently by asking your Patrol Leader or the Senior Patrol Leader to identify a counselor for the merit badge you want to earn. Often Troop activities will align with merit badge requirements but it is up to you to engage the counselor to sign off on your progress.
+21 merit badges are required for the Eagle Rank, 14 of those are a list of required badges that you will accumulate over the course of your journey to Eagle. The others are up to you! What have you always wanted to try? What career do you think you might like? What have you been curious about or even potentially afraid of? Merit badges are a great way to explore the world and find hobbies, interests, and even careers that you never even knew about before Scouting. 
+
+## Courts of Honor
+
+We award merit badges, rank advancement, and other awards at a Court of Honor. These happen every few months and are on the Troop Calendar. Parents, siblings, relatives, and friends are all welcome and encouraged to attend Courts of Honor. Usually they are held in the Scout Cabin but sometimes they are at a special location. You should pay special attention to wearing your full Class-A uniform along with your Merit Badge Sash to the Court of Honor.
+
 
 ---
 
@@ -125,15 +142,8 @@ Your patrol mates and older Scouts will help you along the way.
 
 Scouts try their best to live by the **Scout Oath** and **Scout Law**.
 
-That means being:
+For Scouts crossing over from Cub Scouts, you’ve heard these before, but they will take on greater meaning as you rise through the ranks and become a role model for younger scouts.
 
-* Trustworthy
-* Helpful
-* Kind
-* Brave
-* Respectful
-
-Nobody’s perfect—but we always try.
 
 ### The Scout Oath
 "On my honor I will do my best
@@ -156,12 +166,19 @@ Brave,
 Clean,
 And Reverent".
 
+## Outdoor Code
+
+“As an American, I will do my best to —
+Be clean in my outdoor manners.
+Be careful with fire.
+
 ---
 
 ## What We Expect From You
 
 We ask that you:
 
+* Have a positive attitude
 * Do your best
 * Show respect to others
 * Participate and try new things
@@ -188,119 +205,7 @@ We’re glad you’re part of the troop—and we can’t wait to see what advent
 
 **Welcome to Scouting!**
 
-— Your Scout Leaders
+— Your Fellow Scouts and Scout Leaders
 
 ---
 
-# A Note for Parents & Guardians
-
-Welcome to **Troop 176**! We’re glad your Scout and your family are joining our troop community. This page is just for you.
-
-## About Troop 176
-
-* **Meeting Night:** Monday nights
-* **Time:** 7:00–8:30 PM
-* **Meeting Style:** Active, Scout-led, and fun
-* **Tradition:** We *always* finish meetings with a game
-
-Troop meetings are designed to keep Scouts engaged, learning, and moving. Ending with a game helps build teamwork, friendships, and enthusiasm—while making sure Scouts leave smiling.
-
----
-
-## The Patrol Method (For Parents)
-
-Troop 176 follows the **Patrol Method**, which means Scouts learn leadership by actually practicing it.
-
-* Scouts are organized into small groups called **patrols**
-* Patrols are led by Scouts, not adults
-* Scouts plan, decide, and learn together
-
-Adults serve as **coaches and mentors**, providing guidance, safety, and support while allowing Scouts to grow through experience. This approach builds confidence, responsibility, and independence.
-
----
-
-## Advancement & Progress
-
-Scouts advance at their **own pace**. There is no race.
-
-* Skills are taught by older Scouts and adult leaders
-* Requirements are completed through regular meetings, campouts, and activities
-* Growth and effort matter more than speed
-
-We encourage Scouts to take ownership of their progress while knowing help is always available.
-
----
-
-## Camping & Outdoor Activities
-
-Troop 176 camps **every month**.
-
-Regular camping helps Scouts build confidence, learn outdoor skills, and grow closer to their patrol.
-
-* Campouts are age-appropriate and well-supervised
-* Scouts camp, cook, and work within their patrols
-* Skills learned at meetings are practiced outdoors
-* Safety and youth protection guidelines are always followed
-
-No prior camping experience is required—new Scouts are taught everything step by step.
-
-Camping is a core part of the Scouting experience.
-
-* Campouts are age-appropriate and well-supervised
-* Scouts camp, cook, and work within their patrols
-* Safety and youth protection guidelines are always followed
-
-No prior camping experience is required—new Scouts are taught everything step by step.
-
----
-
-## Uniforms
-
-Wearing the uniform is an important part of being a Scout. It helps build pride, teamwork, and equality.
-
-**Troop 176 uniform expectations:**
-
-* Scouts should wear the **official Scout uniform (Class A)** to meetings whenever possible
-* The uniform includes:
-
-  * Scout shirt with proper patches
-  * Scout pants, shorts, or belt (as available)
-  * Closed-toe shoes
-
-We understand uniforms can take time to get—new Scouts are welcome right away, even if their uniform is not complete yet.
-
-For campouts and active events, Scouts may wear a **Class B** (troop T-shirt or Scouting shirt) as directed.
-
----
-
-## Adult Leadership & Safety
-
-Troop 176 is led by trained adult volunteers who are committed to:
-
-* Youth safety
-* Positive mentoring
-* A welcoming, respectful environment
-
-All activities follow Scouting safety policies and youth protection standards.
-
----
-
-## How Parents Can Help
-
-You support your Scout best by:
-
-* Encouraging them to attend meetings and campouts
-* Letting them try, fail, and try again
-* Asking them about what *they* did and learned
-
-There are also opportunities to volunteer when you’re ready—we’re happy to talk when the time is right.
-
----
-
-## We’re Glad You’re Here
-
-Troop 176 is more than meetings and campouts—it’s a place where Scouts grow into capable, confident young leaders.
-
-Thank you for trusting us with your Scout. We look forward to a great journey together.
-
-— Troop 176 Adult Leaders
