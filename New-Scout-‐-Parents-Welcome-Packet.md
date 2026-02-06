@@ -9,7 +9,28 @@ Welcome to **Troop 176**! We’re glad your Scout and your family are joining ou
 
 Troop meetings are designed to keep Scouts engaged, learning, and moving. Ending with a game helps build teamwork, friendships, and enthusiasm—while making sure Scouts leave smiling.
 
- 
+Scouts crossing over from Cub Scouts pay a pro-rated $150 for the remainder of their annual dues. 
+In following years, scouts renewing annually pay $335 (subject to change). 
+Please ignore all notifications from BSA national about renewing your scout. The Troop will pay for all scouts during our annual recharter. If you do accidentally pay, just let us know and we will reimburse you. 
+
+Do not let cost ever be a barrier to participation. Our unit participates in a wide range of high adventure trips, summer camps, and the dues pay for your registration and monthly activities but the Troop also provides opportunities for scouts to “pay their way” and participate in fundraisers to cover the cost of annual dues and any activities. If they try their best but aren’t able to raise enough funds, and your family cannot afford to pay the difference, the Troop will cover the remainder of outstanding fees upon request but Scouts need to make their best effort to participate. Just reach out if you have any questions or need help. 
+
+Please subscribe to or bookmark the Troop Calendar: https://calendar.google.com/calendar/u/1?cid=MDFhYTljNTk2ZThlZDQ2N2NlYWUxMjI4ZTYyMmM4YjU1OGQ0Njc1OWRjYWY0Y2MyZmMzZDA4ZmZkOGYzMjc4MUBncm91cC5jYWxlbmRhci5nb29nbGUuY29t
+
+Other links depending on your calendar platform of choice:
+https://calendar.google.com/calendar/embed?src=01aa9c596e8ed467ceae1228e622c8b558d46759dcaf4cc2fc3d08ffd8f32781%40group.calendar.google.com&ctz=America%2FNew_York
+
+https://calendar.google.com/calendar/ical/01aa9c596e8ed467ceae1228e622c8b558d46759dcaf4cc2fc3d08ffd8f32781%40group.calendar.google.com/public/basic.ics
+
+Even though we publish an annual calendar overview, it is subject to change based on leader availability, weather, and other circumstances. The google calendar is always the most up-to-date guide. 
+
+We will send RSVP links a couple weeks out from each activity to confirm attendance and coordinate logistics. There will be tabs with a signup, an event overview with important location and contact information, and an event-specific packing list. 
+
+If you don’t have something needed for the campout, please do not hesitate to reach out. Someone will have an extra item your scout can use. 
+
+We use Scoutbook to track rank advancement but rely heavily on scouts to keep track themselves in their physical scout handbook. Please remind your scout to bring it to meetings and events and keep track of their activities in it. 
+
+
 
 ## The Big Shift: From Parent-Led to Scout-Led
 
@@ -236,6 +257,7 @@ All activities follow Scouting safety policies and youth protection standards.
 You support your Scout best by:
 
 * Encouraging them to attend meetings and campouts
+* Encouraging them to be self-motivated to move through the ranks and to pursue merit badges they need for advancement and that they find interesting.
 * Letting them try, fail, and try again
 * Asking them about what *they* did and learned
 
