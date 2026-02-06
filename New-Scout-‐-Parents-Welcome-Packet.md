@@ -1,4 +1,4 @@
-Here’s the straight-talk version of what parents of Cub Scouts crossing over to Scouts BSA really need to know. This is one of the biggest (and best) shifts in Scouting—for kids and adults.
+Here’s the straight-talk version of what parents of Cub Scouts crossing over to Scouting America really need to know. This is one of the biggest (and best) shifts in Scouting—for kids and adults.
 
 ## The Big Shift: From Parent-Led to Scout-Led
 
@@ -21,7 +21,7 @@ Scouts are organized into patrols (small teams of 6–8 youth).
 * Patrols camp, cook, and work together
 * Friendships and responsibility grow fast here
 
-If Cub Scouts was “family camping,” Scouts BSA is team camping.
+If Cub Scouts was “family camping,” Scouting America is team camping.
 
 ## Advancement Is Now the Scout’s Responsibility
 
@@ -30,7 +30,7 @@ In Cub Scouts:
 * Adults track advancement
 * Everyone advances together
 
-In Scouts BSA:
+In Scouting America:
 
 * Scouts must ask for sign-offs
 * Progress happens at individual pace
@@ -96,90 +96,72 @@ The first 3–6 months can feel rocky:
 This is normal.
 Then suddenly—you’ll see confidence, independence, and pride click into place.
 
-The Payoff
+## The Payoff
 
 Scouts who stick with it gain:
 
-Leadership skills
+* Leadership skills
+* Decision-making confidence
+* Outdoor competence
+* Strong friendships
+* A sense of ownership over their growth
 
-Decision-making confidence
-
-Outdoor competence
-
-Strong friendships
-
-A sense of ownership over their growth
-
-Scouts BSA is about becoming capable, not just earning patches.
+Scouting America is about becoming capable, not just earning patches.
 
 
 
-The Scout Handbook: The Scout’s Roadmap
-4
+## The Scout Handbook: The Scout’s Roadmap
 
-Every Scout receives a Scouts BSA Handbook, and it becomes one of their most important tools. This is not just a book—it’s the Scout’s personal record of learning, progress, and achievement.
+
+Every Scout receives a Scouting America Handbook, and it becomes one of their most important tools. This is not just a book—it’s the Scout’s personal record of learning, progress, and achievement.
 
 Inside the handbook:
 
-Rank requirements are clearly listed
-
-Skills are signed off by approved youth leaders or adults
-
-Scoutmaster conference and Board of Review dates are recorded
+* Rank requirements are clearly listed
+* Skills are signed off by approved youth leaders or adults
+* Scoutmaster conference and Board of Review dates are recorded
 
 How Advancement Works in the Handbook
 
-The Scout is responsible for bringing their handbook to meetings and campouts
-
-When a Scout learns a skill, they ask for it to be signed off
-
-Signatures show completion, not perfection—skills improve with practice
-
-The handbook becomes proof of advancement and ownership
+* The Scout is responsible for bringing their handbook to meetings and campouts
+* When a Scout learns a skill, they ask for it to be signed off
+* Signatures show completion, not perfection—skills improve with practice
+* The handbook becomes proof of advancement and ownership
 
 Parents should encourage Scouts to protect and use their handbook, but avoid tracking or managing it for them. Learning responsibility is part of the program.
 
 
 
 
-Adult Volunteer Roles (And Why They Matter)
+## Adult Volunteer Roles (And Why They Matter)
 
 A strong troop is built by many adults sharing the load. Every role supports youth leadership in a different way.
 
 Program & Leadership Support
 
-Scoutmaster (SM) – Primary youth mentor; trains and guides youth leaders
-
-Assistant Scoutmasters (ASM) – Support patrols, skills instruction, camping, and safety
+* Scoutmaster (SM) – Primary youth mentor; trains and guides youth leaders
+* Assistant Scoutmasters (ASM) – Support patrols, skills instruction, camping, and safety
 
 Troop Operations & Organization
 
-Troop Committee Chair – Leads the adult committee and keeps the troop running smoothly
-
-Committee Members – Handle finances, records, equipment, fundraising, and logistics
+* Troop Committee Chair – Leads the adult committee and keeps the troop running smoothly
+* Committee Members – Handle finances, records, equipment, fundraising, and logistics
 
 Advancement & Growth
 
-Advancement Chair – Tracks rank and merit badge progress in official systems
-
-Merit Badge Counselors – Teach specific skills or career-related subjects
+* Advancement Chair – Tracks rank and merit badge progress in official systems
+* Merit Badge Counselors – Teach specific skills or career-related subjects
 
 Safety, Training & Support
 
-Treasurer – Manages troop funds and budgets
-
-Secretary – Keeps records, minutes, and communications organized
-
-Outdoor/Equipment Coordinator – Maintains tents, trailers, and gear
-
-Training Coordinator – Ensures adults and youth receive required training
-
-Chaplain or Chaplain Aide Advisor – Supports the troop’s values and reflection
-
-New Parent Coordinator – Helps families understand how Scouts BSA works
+* Treasurer – Manages troop funds and budgets
+* Secretary – Keeps records, minutes, and communications organized
+* Outdoor/Equipment Coordinator – Maintains tents, trailers, and gear
+* Training Coordinator – Ensures adults and youth receive required training
+* Chaplain or Chaplain Aide Advisor – Supports the troop’s values and reflection
+* New Parent Coordinator – Helps families understand how Scouting America works
 
 No one is expected to do everything—many small roles make a big difference.
-
 
 
 
