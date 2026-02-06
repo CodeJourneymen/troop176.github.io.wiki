@@ -10,6 +10,7 @@
 
 Troop meetings are designed to keep Scouts engaged, learning, and moving. Ending with a game helps build teamwork, friendships, and enthusiasm—while making sure Scouts leave smiling.
 
+![Troop176](https://github.com/CodeJourneymen/troop176.github.io/blob/main/wiki_images/troop176.jpg)
 ---
 
 Helpful information for new scouts:
