@@ -1,5 +1,5 @@
 # Welcome to the Troop 176 wiki.
-
+![troop 176 leaders as lego](https://github.com/CodeJourneymen/troop176.github.io/blob/main/wiki_images/176_leaders_lego.png)
 ## About Troop 176
 
 * **Meeting Night:** Monday nights
