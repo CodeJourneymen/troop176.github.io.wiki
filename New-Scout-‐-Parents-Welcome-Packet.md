@@ -170,3 +170,120 @@ No one is expected to do everything—many small roles make a big difference.
 Volunteering isn’t just about helping the troop—it’s about strengthening the whole Scouting community. When adults step in, meetings run smoother, campouts are safer, and Scouts have more opportunities to lead rather than waiting on overwhelmed leaders.
 
 Just as important, parents build friendships with other adults, forming a support network that often lasts well beyond Scouting. Scouts notice when adults model service, teamwork, and commitment—and that directly helps them grow into confident leaders and responsible community citizens. By volunteering, you’re not only supporting your child, you’re investing in every Scout’s ability to lead, serve, and succeed.
+
+
+
+
+
+# A Note for Parents & Guardians
+
+Welcome to **Troop 176**! We’re glad your Scout and your family are joining our troop community. This page is just for you.
+
+## About Troop 176
+
+* **Meeting Night:** Monday nights
+* **Time:** 7:00–8:30 PM
+* **Meeting Style:** Active, Scout-led, and fun
+* **Tradition:** We *always* finish meetings with a game
+
+Troop meetings are designed to keep Scouts engaged, learning, and moving. Ending with a game helps build teamwork, friendships, and enthusiasm—while making sure Scouts leave smiling.
+
+---
+
+## The Patrol Method (For Parents)
+
+Troop 176 follows the **Patrol Method**, which means Scouts learn leadership by actually practicing it.
+
+* Scouts are organized into small groups called **patrols**
+* Patrols are led by Scouts, not adults
+* Scouts plan, decide, and learn together
+
+Adults serve as **coaches and mentors**, providing guidance, safety, and support while allowing Scouts to grow through experience. This approach builds confidence, responsibility, and independence.
+
+---
+
+## Advancement & Progress
+
+Scouts advance at their **own pace**. There is no race.
+
+* Skills are taught by older Scouts and adult leaders
+* Requirements are completed through regular meetings, campouts, and activities
+* Growth and effort matter more than speed
+
+We encourage Scouts to take ownership of their progress while knowing help is always available.
+
+---
+
+## Camping & Outdoor Activities
+
+Troop 176 camps **every month**.
+
+Regular camping helps Scouts build confidence, learn outdoor skills, and grow closer to their patrol.
+
+* Campouts are age-appropriate and well-supervised
+* Scouts camp, cook, and work within their patrols
+* Skills learned at meetings are practiced outdoors
+* Safety and youth protection guidelines are always followed
+
+No prior camping experience is required—new Scouts are taught everything step by step.
+
+Camping is a core part of the Scouting experience.
+
+* Campouts are age-appropriate and well-supervised
+* Scouts camp, cook, and work within their patrols
+* Safety and youth protection guidelines are always followed
+
+No prior camping experience is required—new Scouts are taught everything step by step.
+
+---
+
+## Uniforms
+
+Wearing the uniform is an important part of being a Scout. It helps build pride, teamwork, and equality.
+
+**Troop 176 uniform expectations:**
+
+* Scouts should wear the **official Scout uniform (Class A)** to meetings whenever possible
+* The uniform includes:
+
+  * Scout shirt with proper patches
+  * Scout pants, shorts, or belt (as available)
+  * Closed-toe shoes
+
+We understand uniforms can take time to get—new Scouts are welcome right away, even if their uniform is not complete yet.
+
+For campouts and active events, Scouts may wear a **Class B** (troop T-shirt or Scouting shirt) as directed.
+
+---
+
+## Adult Leadership & Safety
+
+Troop 176 is led by trained adult volunteers who are committed to:
+
+* Youth safety
+* Positive mentoring
+* A welcoming, respectful environment
+
+All activities follow Scouting safety policies and youth protection standards.
+
+---
+
+## How Parents Can Help
+
+You support your Scout best by:
+
+* Encouraging them to attend meetings and campouts
+* Letting them try, fail, and try again
+* Asking them about what *they* did and learned
+
+There are also opportunities to volunteer when you’re ready—we’re happy to talk when the time is right.
+
+---
+
+## We’re Glad You’re Here
+
+Troop 176 is more than meetings and campouts—it’s a place where Scouts grow into capable, confident young leaders.
+
+Thank you for trusting us with your Scout. We look forward to a great journey together.
+
+— Troop 176 Adult Leaders
