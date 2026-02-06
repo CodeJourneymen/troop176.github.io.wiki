@@ -1,4 +1,14 @@
-Here’s the straight-talk version of what parents of Cub Scouts crossing over to Scouting America really need to know. This is one of the biggest (and best) shifts in Scouting—for kids and adults.
+Welcome to **Troop 176**! We’re glad your Scout and your family are joining our troop community. This page is just for you.
+
+## About Troop 176
+
+* **Meeting Night:** Monday nights
+* **Time:** 7:00–8:30 PM
+* **Meeting Style:** Active, Scout-led, and fun
+* **Tradition:** We *always* finish meetings with a game
+
+Troop meetings are designed to keep Scouts engaged, learning, and moving. Ending with a game helps build teamwork, friendships, and enthusiasm—while making sure Scouts leave smiling.
+
 
 ## The Big Shift: From Parent-Led to Scout-Led
 
@@ -177,16 +187,6 @@ Just as important, parents build friendships with other adults, forming a suppor
 
 # A Note for Parents & Guardians
 
-Welcome to **Troop 176**! We’re glad your Scout and your family are joining our troop community. This page is just for you.
-
-## About Troop 176
-
-* **Meeting Night:** Monday nights
-* **Time:** 7:00–8:30 PM
-* **Meeting Style:** Active, Scout-led, and fun
-* **Tradition:** We *always* finish meetings with a game
-
-Troop meetings are designed to keep Scouts engaged, learning, and moving. Ending with a game helps build teamwork, friendships, and enthusiasm—while making sure Scouts leave smiling.
 
 ---
 
