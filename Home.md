@@ -13,4 +13,4 @@ Troop meetings are designed to keep Scouts engaged, learning, and moving. Ending
 
 [Scout Welcome Packet](https://github.com/CodeJourneymen/troop176.github.io/wiki/New-Scout-%E2%80%90-Scout-Welcome-Packet)
 
-[Parent Welcome Packet] (https://github.com/CodeJourneymen/troop176.github.io/wiki/New-Scout-%E2%80%90-Parents-Welcome-Packet)
+[Parent Welcome Packet](https://github.com/CodeJourneymen/troop176.github.io/wiki/New-Scout-%E2%80%90-Parents-Welcome-Packet)
