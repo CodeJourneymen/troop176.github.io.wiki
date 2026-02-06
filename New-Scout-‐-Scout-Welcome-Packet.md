@@ -114,8 +114,8 @@ Don’t worry if you’ve never camped before—your fellow scouts will teach yo
 ---
 
 ## Advancement: The Journey to Eagle
-![Handbook](https://github.com/CodeJourneymen/troop176.github.io/blob/main/wiki_images/handbook.jpg|width=400)
-![rank patch](https://github.com/CodeJourneymen/troop176.github.io/blob/main/wiki_images/advance_patch.jpg|width=400)
+![Handbook](https://github.com/CodeJourneymen/troop176.github.io/blob/main/wiki_images/handbook.jpg | width=400)
+![rank patch](https://github.com/CodeJourneymen/troop176.github.io/blob/main/wiki_images/advance_patch.jpg | width=400)
 
 Scouting has ranks you can earn by learning skills, earning merit badges, demonstrating leadership, volunteering and showing Scout spirit:
 
