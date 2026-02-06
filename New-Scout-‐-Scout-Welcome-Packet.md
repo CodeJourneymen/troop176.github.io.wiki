@@ -7,7 +7,7 @@ We’re really excited that you’re joining our Scout troop. You’re about to 
 
 Let’s show you how things work!
 
----
+
 
 ## What Is Scouting All About?
 
@@ -21,7 +21,7 @@ Scouting is about:
 
 You’ll learn by **doing**, not just listening—and you’ll get better every week.
 
----
+
 
 ## The Patrol Method (This Is a Big Deal!)
 
@@ -45,7 +45,7 @@ Your patrol:
 
 Think of your patrol like a mini-team inside the troop. You’ll stick together, laugh together, and grow together.
 
----
+
 
 ## Who’s in Charge?
 
@@ -65,10 +65,6 @@ Elections take place twice a year and include:
 * Quartermaster (Keeps up with all of our troop equipment and supplies)
 * Librarian (Keeps up with merit badge books, maps, guides, and other resources)
 
-
-
-
-
 Adults (called **Scoutmasters** and **Assistant Scoutmasters**) are here to:
 
 * Keep everyone safe
@@ -76,9 +72,9 @@ Adults (called **Scoutmasters** and **Assistant Scoutmasters**) are here to:
 * Give advice and encouragement
 
 But the decisions? The planning? The action?
-👉 That’s mostly up to Scouts.
+That’s mostly up to Scouts.
 
----
+
 
 ## Meetings: What to Expect
 
@@ -95,7 +91,7 @@ At troop meetings, you’ll usually:
 
 Meetings are active, fun, and sometimes loud—and that’s okay!
 
----
+
 
 ## Camping & Adventures
 
@@ -111,7 +107,7 @@ On campouts, you’ll:
 
 Don’t worry if you’ve never camped before—your fellow scouts will teach you everything step by step.
 
----
+
 
 ## Advancement: The Journey to Eagle
 <img src="https://github.com/CodeJourneymen/troop176.github.io/blob/main/wiki_images/handbook.jpg" width="300"/>
@@ -129,17 +125,20 @@ You move at **your own pace**. You’ll be encouraged and supported by other sco
 
 With focus, self-motivation, and attending summer camp, Scouts can get to first class within a year or two if they want. Many take longer but some get there even faster. First class or higher rank scouts can sign off on your requirements, but it’s up to you to ask them to. 
 
+
+
 ## Merit Badges
 
 Merit badges are available for a wide range of exciting and interesting topics. They can be earned at summer camp, at merit badge colleges, or independently by asking your Patrol Leader or the Senior Patrol Leader to identify a counselor for the merit badge you want to earn. Often Troop activities will align with merit badge requirements but it is up to you to engage the counselor to sign off on your progress.
 21 merit badges are required for the Eagle Rank, 14 of those are a list of required badges that you will accumulate over the course of your journey to Eagle. The others are up to you! What have you always wanted to try? What career do you think you might like? What have you been curious about or even potentially afraid of? Merit badges are a great way to explore the world and find hobbies, interests, and even careers that you never even knew about before Scouting. 
+
+
 
 ## Courts of Honor
 
 We award merit badges, rank advancement, and other awards at a Court of Honor. These happen every few months and are on the Troop Calendar. Parents, siblings, relatives, and friends are all welcome and encouraged to attend Courts of Honor. Usually they are held in the Scout Cabin but sometimes they are at a special location. You should pay special attention to wearing your full Class-A uniform along with your Merit Badge Sash to the Court of Honor.
 
 
----
 
 ## The Scout Oath & Law
 
@@ -149,33 +148,35 @@ For Scouts crossing over from Cub Scouts, you’ve heard these before, but they 
 
 
 ### The Scout Oath
-"On my honor I will do my best
-To do my duty to God and my country and to obey the Scout Law;
-To help other people at all times;
+"On my honor I will do my best<br/>
+To do my duty to God and my country and to obey the Scout Law;<br/>
+To help other people at all times;<br/>
 To keep myself physically strong, mentally awake, and morally straight". 
 
 ### The Scout Law
-"A Scout is:
-Trustworthy,
-Loyal,
-Helpful,
-Friendly,
-Courteous,
-Kind,
-Obedient,
-Cheerful,
-Thrifty,
-Brave,
-Clean,
+"A Scout is:<br/>
+Trustworthy,<br/>
+Loyal,<br/>
+Helpful,<br/>
+Friendly,<br/>
+Courteous,<br/>
+Kind,<br/>
+Obedient,<br/>
+Cheerful,<br/>
+Thrifty,<br/>
+Brave,<br/>
+Clean,<br/>
 And Reverent".
+
+
 
 ## Outdoor Code
 
-“As an American, I will do my best to —
-Be clean in my outdoor manners.
-Be careful with fire.
+“As an American, I will do my best to —<br/>
+Be clean in my outdoor manners.<br/>
+Be careful with fire.<br/>
 
----
+
 
 ## What We Expect From You
 
@@ -190,7 +191,7 @@ We ask that you:
 
 Mistakes are okay—that’s how you learn.
 
----
+
 
 ## You Belong Here
 
@@ -210,5 +211,4 @@ We’re glad you’re part of the troop—and we can’t wait to see what advent
 
 — Your Fellow Scouts and Scout Leaders
 
----
 
