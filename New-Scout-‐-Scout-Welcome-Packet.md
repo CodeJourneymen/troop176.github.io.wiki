@@ -32,7 +32,7 @@ Here’s how it works:
 
 * You’ll be part of a **patrol** (a small team of about 6–8 Scouts)
 * Your patrol becomes your main group for games, meetings, and campouts
-* Each patrol has a **Patrol Leader**, who is a Scout—just like you!
+* Each patrol elects a **Patrol Leader**, who is a Scout—just like you!
 * You get to pick your Patrols name - Some of the current patrols are called, Timberwolves Patrol, Cheese Patrol, Insert Name here Patrol. You can use whatever name speaks to your patrol. You will develop a patrol flag, and patrol cheer together.
 
 Your patrol:
@@ -53,11 +53,20 @@ Here’s something cool about this troop:
 * **Scouts run the troop**
 * **Adults are here to help, not boss**
 
-Scouts take leadership roles like:
+The annual calendar of events, weekly meetings, monthly adventures, annual high adventure trips, and major decisions affecting scouts are made by the Patrol Leader Council (PLC) which meets once a month, usually the Monday after a weekend adventure. This is a committee made up of elected scouts. 
+Elections take place twice a year and include:
 
-* Patrol Leader
-* Senior Patrol Leader
-* Assistant Patrol Leader
+* Senior Patrol Leader (SPL) (This is basically the CEO of the Troop. The SPL is the most important youth leadership position as they truly run the Troop with help from the PLC and adults.) 
+* Assistant Senior Patrol Leader (They are the right hand for the SPL and stand in for the SPL if they can’t make a trip or a meeting). 
+* Patrol Leader (They organize their patrol and represent their patrol at the Patrol Leader Council (PLC) meeting. They work with the PLC to organize activities and ensure that the needs of scouts in their patrol are being met. They are your first point of contact if you need something or if you have a suggestion for the PLC meeting)
+* Assistant Patrol Leader (They help the PL and stand in if the PL can’t make a trip or a meeting)
+* Scribe (Makes note of important decisions at PLC meetings)
+* Quartermaster (Keeps up with all of our troop equipment and supplies)
+* Librarian (Keeps up with merit badge books, maps, guides, and other resources)
+
+
+
+
 
 Adults (called **Scoutmasters** and **Assistant Scoutmasters**) are here to:
 
