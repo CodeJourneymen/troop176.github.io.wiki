@@ -9,6 +9,7 @@ Welcome to **Troop 176**! We’re glad your Scout and your family are joining ou
 
 Troop meetings are designed to keep Scouts engaged, learning, and moving. Ending with a game helps build teamwork, friendships, and enthusiasm—while making sure Scouts leave smiling.
 
+--- 
 
 ## The Big Shift: From Parent-Led to Scout-Led
 
@@ -33,6 +34,7 @@ Scouts are organized into patrols (small teams of 6–8 youth).
 
 If Cub Scouts was “family camping,” Scouting America is team camping.
 
+
 ## Advancement Is Now the Scout’s Responsibility
 
 In Cub Scouts:
@@ -51,19 +53,31 @@ Scout → Tenderfoot → Second Class → First Class → Star → Life → Eagl
 
 Parents support—but do not manage advancement.
 
-## Camping Gets More Real (and More Awesome)
+We encourage Scouts to take ownership of their progress while knowing help is always available.
 
-Expect:
+---
 
-* Monthly campouts
-* Scouts cooking their own meals
-* Packing their own gear
-* Weather that isn’t always perfect
+## Camping & Outdoor Activities
+
+Troop 176 camps **every month**.
+Camping is a core part of the Scouting experience.
+Regular camping helps Scouts build confidence, learn outdoor skills, and grow closer to their patrol.
+
+* Campouts are age-appropriate and well-supervised
+* Scouts camp, cook, and work within their patrols
+* Skills learned at meetings are practiced outdoors
+* Safety and youth protection guidelines are always followed
+
+No prior camping experience is required—new Scouts are taught by fellow scouts and adults everything step by step.
+
 
 This builds resilience fast. Cold nights and burnt pancakes become stories, not failures.
 
-## Parents: Your Role Changes
 
+
+
+
+## Parents: Your Role Changes
 
 You are no longer a den helper by default.
 
