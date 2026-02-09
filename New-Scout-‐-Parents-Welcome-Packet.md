@@ -4,8 +4,9 @@ Welcome to **Troop 176**! We’re glad your Scout and your family are joining ou
 
 * **Meeting Night:** Monday nights
 * **Time:** 7:00–8:30 PM
+* **Location** [St. Augustine Catholic Church](https://www.google.com/maps/place/St+Augustine+Catholic+Church/@35.1490678,-85.3211245,17.04z/data=!4m6!3m5!1s0x8860f5a176400a47:0x2485ea8f45d01505!8m2!3d35.148884!4d-85.3184606!16s%2Fg%2F1v27w6vp?entry=ttu&g_ep=EgoyMDI2MDIwNC4wIKXMDSoASAFQAw%3D%3D)
 * **Meeting Style:** Active, Scout-led, and fun
-* **Tradition:** We *always* finish meetings with a game
+* **Tradition:** We finish meetings with a game
 
 Troop meetings are designed to keep Scouts engaged, learning, and moving. Ending with a game helps build teamwork, friendships, and enthusiasm—while making sure Scouts leave smiling.
 
