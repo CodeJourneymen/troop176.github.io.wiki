@@ -12,7 +12,7 @@ Troop meetings are designed to keep Scouts engaged, learning, and moving. Ending
 
 ## Fees for new AOL scouts
 * Scouts crossing over from Cub Scouts pay a pro-rated $150 for the remainder of their annual dues. 
-* In following years, scouts renewing annually pay 35 (subject to change). 
+* In following years, scouts renewing annually pay $335 (subject to change). 
 * Please ignore all notifications from BSA national about renewing your scout. The Troop will pay for all scouts during our annual recharter. If you do accidentally pay, just let us know and we will reimburse you. 
 
 * Do not let cost ever be a barrier to participation. 
